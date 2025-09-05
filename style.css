@@ -1,0 +1,24 @@
+#countlabel{
+    display: block;
+    text-align: center;
+    font-size: 10em;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+#btncontainer{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+.buttons{
+    padding: 10px 10px;
+    font-size: 2em;
+    color: white;
+    background-color: rgb(6, 204, 234);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.25s;
+}
+.buttons:hover{
+    background-color: rgb(6, 14, 243);
+}
